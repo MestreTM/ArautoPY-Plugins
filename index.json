@@ -3,9 +3,9 @@
     "id": "folhas_promocionais",
     "repo": "MestreTM/Gerador-de-Cartaz-Plugin",
     "tag": "v1.0.1",
-    "name": "Gerador de cartaz",
-    "description": "Editor de cartazes promocionais (A4, A2 e tamanhos personalizados) puxando os produtos via banco de dados. Sistema com camadas, dados do produto e imagem do Cosmos. Salva templates e exporta PNG/JPG/PDF..",
-    "icon": "gerador_de_cartaz.jpg"
+    "nome": "Gerador de cartaz",
+    "descricao": "Editor de cartazes promocionais (A4, A2 e tamanhos personalizados) puxando os produtos via banco de dados. Sistema com camadas, dados do produto e imagem do Cosmos. Salva templates e exporta PNG/JPG/PDF.",
+    "icone": "icons/gerador_de_cartaz.jpg",
     "min_versao_app": "1.0.0"
   },
   {
