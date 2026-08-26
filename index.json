@@ -8,11 +8,12 @@
     "icon": "icons/plugin-exemplo.png"
   },
   {
-    "id": "outro-plugin",
-    "repo": "outrouser/outro-plugin",
-    "tag": "v0.9.1",
-    "name": "Outro Plugin",
-    "description": "Consulta preços direto do PDV em tempo real.",
-    "icon": "icons/outro-plugin.gif"
+    "id": "propagandas_tc506",
+    "repo": "MestreTM/propagandas_tc506_plugin",
+    "tag": "v1.0.0",
+    "nome": "Propagandas TC-506M",
+    "descricao": "Gera propagandas 480×272 BMP a partir de template e envia aos terminais TC-506 conectados.",
+    "icone": "icons/propagandas_tc506.png",
+    "min_versao_app": "1.0.0"
   }
 ]
