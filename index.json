@@ -1,0 +1,18 @@
+[
+  {
+    "id": "plugin-exemplo",
+    "repo": "usuario-terceiro/plugin-exemplo",
+    "tag": "v1.2.0",
+    "name": "Plugin de Exemplo",
+    "description": "Integra o ArautoPY com o sistema XYZ de emissão de notas.",
+    "icon": "icons/plugin-exemplo.png"
+  },
+  {
+    "id": "outro-plugin",
+    "repo": "outrouser/outro-plugin",
+    "tag": "v0.9.1",
+    "name": "Outro Plugin",
+    "description": "Consulta preços direto do PDV em tempo real.",
+    "icon": "icons/outro-plugin.gif"
+  }
+]
