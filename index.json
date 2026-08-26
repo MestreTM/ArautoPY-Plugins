@@ -13,7 +13,7 @@
     "tag": "v1.0.0",
     "nome": "Propagandas TC-506M",
     "descricao": "Gera propagandas 480×272 BMP a partir de template e envia aos terminais TC-506 conectados.",
-    "icone": "icons/propagandas_tc506.png",
+    "icone": "icons/propagandas_tc506.jpg",
     "min_versao_app": "1.0.0"
   }
 ]
