@@ -1,11 +1,12 @@
 [
   {
-    "id": "plugin-exemplo",
-    "repo": "usuario-terceiro/plugin-exemplo",
-    "tag": "v1.2.0",
-    "name": "Plugin de Exemplo",
-    "description": "Integra o ArautoPY com o sistema XYZ de emissão de notas.",
-    "icon": "icons/plugin-exemplo.png"
+    "id": "folhas_promocionais",
+    "repo": "MestreTM/Gerador-de-Cartaz-Plugin",
+    "tag": "v1.0.1",
+    "name": "Gerador de cartaz",
+    "description": "Editor de cartazes promocionais (A4, A2 e tamanhos personalizados) puxando os produtos via banco de dados. Sistema com camadas, dados do produto e imagem do Cosmos. Salva templates e exporta PNG/JPG/PDF..",
+    "icon": "gerador_de_cartaz.jpg"
+    "min_versao_app": "1.0.0"
   },
   {
     "id": "propagandas_tc506",
