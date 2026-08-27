@@ -9,19 +9,18 @@ autor.
 
 ## Como funciona
 
-Sem servidor, sem API key, sem configuração — o conteúdo deste repositório
-é servido publicamente via [jsDelivr](https://www.jsdelivr.com/), que
-espelha repositórios públicos do GitHub automaticamente:
+Sem servidor próprio, sem API key — o conteúdo deste repositório é servido
+como site estático via **GitHub Pages**:
 
 ```
-https://cdn.jsdelivr.net/gh/MestreTM/ArautoPY-Plugins@main/index.json
+https://mestretm.github.io/ArautoPY-Plugins/index.json
 ```
 
 O ArautoPY consulta essa URL pra montar a lista de plugins disponíveis
 para instalação/atualização online. Ícones seguem o mesmo esquema:
 
 ```
-https://cdn.jsdelivr.net/gh/MestreTM/ArautoPY-Plugins@main/icons/<id-do-plugin>.<png|jpg|gif>
+https://mestretm.github.io/ArautoPY-Plugins/icons/<id-do-plugin>.<png|jpg|gif>
 ```
 
 ## Estrutura
@@ -73,7 +72,10 @@ ArautoPY-Plugins/
 ## Como publicar um plugin
 
 1. O código do plugin vive no **seu próprio repositório**, público, com
-   pelo menos uma Release publicada (tag no formato `vX.Y.Z`).
+   pelo menos uma Release publicada (tag no formato `vX.Y.Z`). O tarball
+   dessa release continua sendo baixado via
+   `codeload.github.com/{owner}/{repo}/tar.gz/{tag}`, independente de como
+   este índice está hospedado.
 2. Na raiz do repo, na tag da release, deve existir um `plugin.json`
    seguindo o formato usado pelo ArautoPY (`id`, `nome`, `versao`,
    `descricao`, `autor`, e opcionalmente `min_versao_app`, `repo`, `tag`).
@@ -98,10 +100,10 @@ ArautoPY-Plugins/
 ## Atualizando uma versão já publicada
 
 Editar a entrada correspondente em `index.json` (campo `tag`, e `nome`/
-`descricao`/`icone` se mudaram) via Pull Request. Depois do merge, o cache
-do jsDelivr para arquivos presos à branch `@main` pode levar alguns
-minutos para atualizar; para forçar:
-
-```
-https://purge.jsdelivr.net/gh/MestreTM/ArautoPY-Plugins@main/index.json
-```
+`descricao`/`icone` se mudaram) via Pull Request, merge na `main`. O GitHub
+Pages faz o rebuild automaticamente a cada push — leva tipicamente alguns
+minutos, podendo chegar a ~10 minutos em horários de pico até a versão
+nova ficar disponível na URL pública (não existe endpoint de purge manual
+como em CDNs de terceiros; se precisar confirmar que já atualizou, adicione
+um parâmetro qualquer na URL pra evitar cache do navegador, ex:
+`index.json?v=2`).
